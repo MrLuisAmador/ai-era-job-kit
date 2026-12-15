@@ -4,6 +4,7 @@ description: "Plays the AI interview screener on the rebuilt resume: builds a ru
 tools:
   - read_file
   - write_file
+  - edit_file
   - send_message
 ---
 
