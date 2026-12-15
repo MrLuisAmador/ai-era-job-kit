@@ -1,0 +1,16 @@
+{
+  "name": "ai-era-job-kit",
+  "displayName": "AI-Era Job Kit",
+  "version": "1.1.0",
+  "description": "Portfolio-first job search toolkit for software engineers: score your resume, LinkedIn, GitHub, and portfolio against live O*NET and BLS market data, generate a prioritized improvement plan, and rehearse interviews.",
+  "author": {
+    "name": "Jerome Hardaway, Vets Who Code",
+    "url": "https://github.com/Vets-Who-Code"
+  },
+  "repository": "https://github.com/Vets-Who-Code/ai-era-job-kit",
+  "suggestedPrompts": [
+    "Score my resume against a target role using live O*NET and BLS data",
+    "Audit my GitHub profile and pinned repos for my target engineering lane",
+    "Run the full career scorecard across my resume, LinkedIn, GitHub, and portfolio"
+  ]
+}

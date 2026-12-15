@@ -16,7 +16,13 @@ Built for the *Job Hunting in the AI Era* workshop on Master.dev (formerly Front
    /plugin marketplace add <owner>/<repo>
    /plugin install ai-era-job-kit@ai-era-job-kit
    ```
-2. **Copy into your user config** so it works in every project:
+2. **As a Google Antigravity plugin:**
+   Clone this repo into your global Antigravity plugins directory (or symlink a local clone):
+   ```
+   git clone https://github.com/Vets-Who-Code/ai-era-job-kit.git ~/.gemini/config/plugins/ai-era-job-kit
+   ```
+   Antigravity discovers `.antigravity-plugin/plugin.json` automatically along with all 7 skills and 7 agents, keeping `scripts/`, `templates/`, and `references/` in place two folders up from each skill.
+3. **Copy into your user config** so it works in every project:
    ```
    cp -r skills/* ~/.claude/skills/
    cp agents/*.md ~/.claude/agents/
@@ -24,7 +30,7 @@ Built for the *Job Hunting in the AI Era* workshop on Master.dev (formerly Front
    cp -r scripts templates references ~/.claude/
    ```
    The last line matters: each skill looks two folders up from itself for `scripts/`, `templates/` and `references/`, so they have to sit next to `skills/`.
-3. **Other AI tools:** each `skills/*/SKILL.md` is plain Markdown instructions; paste or load it into any assistant that supports skills or custom instructions. The scripts run anywhere Python runs.
+4. **Other AI tools:** each `skills/*/SKILL.md` is plain Markdown instructions; paste or load it into any assistant that supports skills or custom instructions. The scripts run anywhere Python runs.
 
 Docs: Claude Code skills https://docs.claude.com/en/docs/claude-code/skills · subagents https://docs.claude.com/en/docs/claude-code/sub-agents · plugins https://docs.claude.com/en/docs/claude-code/plugins
 
