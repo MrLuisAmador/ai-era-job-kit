@@ -73,7 +73,7 @@ The `career-scorecard` agent runs all seven in order. Step 5 gives two scores be
 
 No labs run during the session. Each module's take-home lab is in `TAKE-HOME.md`.
 
-Run `/job-hunt` to see your next step. Shortcuts: `/score-resume`, `/score-all`, `/mock-screen`.
+In Antigravity, invoke any skill or subagent directly by name or natural language (for example, `resume-scorer`, `github-scorer`, `career-scorecard`, `recruiter-screen`, or `ai-interviewer`).
 
 ## Start here: score your resume in 5 minutes
 
@@ -83,7 +83,7 @@ You need Python 3.10+ and your resume as `.pdf`, `.docx` or `.txt`. Nothing to i
    ```
    mkdir -p ~/job-search && cd ~/job-search
    cp ~/Downloads/my-resume.pdf .
-   KIT=~/code/ai-era-job-kit        # wherever this folder lives
+   KIT=~/.gemini/config/plugins/ai-era-job-kit        # default Antigravity plugin path
    ```
 2. **Score it** against the job you want. Name the role in plain words:
    ```
@@ -98,7 +98,7 @@ You need Python 3.10+ and your resume as `.pdf`, `.docx` or `.txt`. Nothing to i
 4. **Fix and rerun** the same command. To move a skill up, name it in an Experience or Projects bullet with a number ("cut the compute bill 35%"). Only add what you can defend.
 5. **Lint the file you'll send:** `python3 $KIT/scripts/resume_rebuild.py --check my-resume.pdf`. "Passes the spec." means it's ready.
 
-In Claude Code the same thing is one line: `/score-resume ~/job-search/my-resume.pdf "software developer"`.
+In Antigravity, ask: *"Use `resume-scorer` on `~/job-search/my-resume.pdf` for \"software developer\"."*
 
 No skill reaches **proven** until GitHub or LinkedIn backs it, so a first score in the 60s or 70s is normal. The full chain below adds that proof.
 
@@ -125,7 +125,7 @@ python3 $KIT/scripts/score_all.py --resume my-resume.pdf --role "software develo
 
 It prints one line per surface, then the combined report: the total, the machine read, the human read and the resume gate. Every report is saved in the folder, and `plan.md` lists what to fix first.
 
-**After the first run it's just `python3 $KIT/scripts/score_all.py`**, or `/score-all` in Claude Code. Your answers are saved to `score-all.json` in the folder; pass a flag again to change one. If a live pull fails, that surface is left out and named at the end. An older score is never used in its place. On a shared network, `export GITHUB_TOKEN=$(gh auth token)` first so GitHub's hourly limit doesn't stop you.
+**After the first run it's just `python3 $KIT/scripts/score_all.py`**, or ask Antigravity to run the `career-scorecard` agent. Your answers are saved to `score-all.json` in the folder; pass a flag again to change one. If a live pull fails, that surface is left out and named at the end. An older score is never used in its place. On a shared network, `export GITHUB_TOKEN=$(gh auth token)` first so GitHub's hourly limit doesn't stop you.
 
 ## Quick start: the full chain (in order)
 
