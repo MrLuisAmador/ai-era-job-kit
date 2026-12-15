@@ -2,12 +2,13 @@
   "name": "ai-era-job-kit",
   "displayName": "AI-Era Job Kit",
   "version": "1.1.0",
-  "description": "Portfolio-first job search toolkit for software engineers: score your resume, LinkedIn, GitHub, and portfolio against live O*NET and BLS market data, generate a prioritized improvement plan, and rehearse interviews.",
+  "description": "Google Antigravity plugin port of Vets Who Code's portfolio-first job search toolkit: score your resume, LinkedIn, GitHub, and portfolio against live O*NET and BLS data, generate a prioritized improvement plan, and rehearse interviews.",
   "author": {
-    "name": "Jerome Hardaway, Vets Who Code",
-    "url": "https://github.com/Vets-Who-Code"
+    "name": "Luis Amador (Antigravity port of Vets Who Code / Jerome Hardaway)",
+    "url": "https://github.com/MrLuisAmador"
   },
-  "repository": "https://github.com/Vets-Who-Code/ai-era-job-kit",
+  "homepage": "https://github.com/MrLuisAmador/ai-era-job-kit#readme",
+  "repository": "https://github.com/MrLuisAmador/ai-era-job-kit",
   "suggestedPrompts": [
     "Score my resume against a target role using live O*NET and BLS data",
     "Audit my GitHub profile and pinned repos for my target engineering lane",

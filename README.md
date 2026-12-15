@@ -1,38 +1,25 @@
-# AI-Era Job Kit
+# AI-Era Job Kit (Google Antigravity Plugin)
 
-**Bottom line:** a free, portfolio-first toolkit for getting a software engineering job in the AI era. Your portfolio is the base; your resume, LinkedIn and GitHub are scored against the market and rebuilt from it. One scoring chain of 7 skills, 7 agents that use those skills, 4 commands and 12 no-dependency Python scripts. All market data is public, keyless and pulled live on every run. Every number behind a "why" names its source: see `METHOD.md`.
+**Bottom line:** a Google Antigravity native plugin port of [Vets-Who-Code/ai-era-job-kit](https://github.com/Vets-Who-Code/ai-era-job-kit), a free, portfolio-first toolkit for getting a software engineering job in the AI era. Your portfolio is the base; your resume, LinkedIn and GitHub are scored against the market and rebuilt from it. One scoring chain of 7 skills, 7 least-privilege Antigravity subagents that use those skills, and 12 no-dependency Python scripts. All market data is public, keyless and pulled live on every run. Every number behind a "why" names its source: see `METHOD.md`.
 
 **The Three Laws:**
 1. Measure everything.
 2. Never list what you can't defend.
 3. Distribution beats talent.
 
-Built for the *Job Hunting in the AI Era* workshop on Master.dev (formerly Frontend Masters).
+Originally built by Jerome Hardaway / Vets Who Code for the *Job Hunting in the AI Era* workshop on Master.dev (formerly Frontend Masters). Ported to Google Antigravity with native `.antigravity-plugin/plugin.json` discovery and least-privilege Antigravity tool mappings across all 7 agents.
 
-## Install (pick one)
+## Install in Google Antigravity
 
-1. **As a Claude Code plugin** (once this folder is published to a GitHub repo):
-   ```
-   /plugin marketplace add <owner>/<repo>
-   /plugin install ai-era-job-kit@ai-era-job-kit
-   ```
-2. **As a Google Antigravity plugin:**
-   Clone this repo into your global Antigravity plugins directory (or symlink a local clone):
-   ```
-   git clone https://github.com/Vets-Who-Code/ai-era-job-kit.git ~/.gemini/config/plugins/ai-era-job-kit
-   ```
-   Antigravity discovers `.antigravity-plugin/plugin.json` automatically along with all 7 skills and 7 agents, keeping `scripts/`, `templates/`, and `references/` in place two folders up from each skill.
-3. **Copy into your user config** so it works in every project:
-   ```
-   cp -r skills/* ~/.claude/skills/
-   cp agents/*.md ~/.claude/agents/
-   cp commands/*.md ~/.claude/commands/
-   cp -r scripts templates references ~/.claude/
-   ```
-   The last line matters: each skill looks two folders up from itself for `scripts/`, `templates/` and `references/`, so they have to sit next to `skills/`.
-4. **Other AI tools:** each `skills/*/SKILL.md` is plain Markdown instructions; paste or load it into any assistant that supports skills or custom instructions. The scripts run anywhere Python runs.
+Clone this repo directly into your global Antigravity plugins directory (or symlink your local clone):
 
-Docs: Claude Code skills https://docs.claude.com/en/docs/claude-code/skills · subagents https://docs.claude.com/en/docs/claude-code/sub-agents · plugins https://docs.claude.com/en/docs/claude-code/plugins
+```bash
+git clone https://github.com/MrLuisAmador/ai-era-job-kit.git ~/.gemini/config/plugins/ai-era-job-kit
+```
+
+Antigravity automatically discovers `.antigravity-plugin/plugin.json`, all **7 skills**, and all **7 subagents** (`ai-interviewer`, `ats-screener`, `brag-curator`, `career-scorecard`, `dev-team-reviewer`, `final-round-panel`, `recruiter-screen`), keeping `scripts/`, `templates/`, and `references/` in place two folders up from each skill.
+
+Invoke any skill or agent directly by name or natural language in Antigravity (for example: *"Score my resume against Senior Frontend Engineer"* or *"Run the career-scorecard agent"*).
 
 ## Requirements
 
